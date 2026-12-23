@@ -1,0 +1,27 @@
+{
+  "name": "amilesblog",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check && astro build"
+  },
+  "dependencies": {
+    "@astrojs/markdown-satteri": "^0.5.1",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "astro": "^7.5.3",
+    "plotly.js-basic-dist-min": "^4.4.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
+  }
+}

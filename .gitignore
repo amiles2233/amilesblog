@@ -4,6 +4,10 @@
 .Ruserdata
 blogdown
 .DS_Store
-public/
 .RDS
 .csv
+
+# Astro
+node_modules/
+dist/
+.astro/

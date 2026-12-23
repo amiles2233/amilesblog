@@ -1,0 +1,61 @@
+---
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import { formatDate, getPosts, postUrl, termUrl, urlParts } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: urlParts(post),
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+
+const { post, newer, older } = Astro.props;
+const { title, description, date, categories, tags } = post.data;
+const { Content } = await render(post);
+---
+
+<Base title={title} description={description} type="article">
+  <article class="page post">
+    <header>
+      <h1>{title}</h1>
+      <p class="meta">
+        <time datetime={date.toISOString().slice(0, 10)}>{formatDate(date)}</time>
+        {categories.map((term) => <a href={termUrl('categories', term)}>{term}</a>)}
+      </p>
+    </header>
+    <div class="prose"><Content /></div>
+    {tags.length > 0 && (
+      <p class="meta tags">Tagged {tags.map((term) => <a href={termUrl('tags', term)}>{term}</a>)}</p>
+    )}
+    <nav class="pager" aria-label="More posts">
+      {older && <a href={postUrl(older)}><span>Older</span>{older.data.title}</a>}
+      {newer && <a class="newer" href={postUrl(newer)}><span>Newer</span>{newer.data.title}</a>}
+    </nav>
+  </article>
+</Base>
+
+<script>
+  // Interactive charts: <div class="plotly-chart" data-src="/charts/name.json">.
+  // Add data-min-width="700" to make a wide chart scroll sideways on phones.
+  // Plotly is only downloaded on pages that have one.
+  const charts = document.querySelectorAll<HTMLElement>('.plotly-chart');
+  if (charts.length) {
+    const { default: Plotly } = await import('plotly.js-basic-dist-min');
+    for (const el of charts) {
+      try {
+        const res = await fetch(el.dataset.src!);
+        if (!res.ok) throw new Error(`${res.status} ${el.dataset.src}`);
+        const { data, layout } = await res.json();
+        const canvas = document.createElement('div');
+        canvas.style.cssText = `height: 100%; min-width: ${Number(el.dataset.minWidth ?? 0)}px`;
+        el.replaceChildren(canvas);
+        await Plotly.newPlot(canvas, data, { ...layout, autosize: true }, { responsive: true, displaylogo: false });
+      } catch (error) {
+        console.error(error);
+        el.textContent = 'This chart could not be loaded.';
+      }
+    }
+  }
+</script>

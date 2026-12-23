@@ -1,0 +1,30 @@
+---
+import { formatDate, postUrl, type Post } from '../lib/posts';
+
+interface Props { posts: Post[] }
+const years = new Map<number, Post[]>();
+for (const post of Astro.props.posts) {
+  const year = post.data.date.getUTCFullYear();
+  years.set(year, [...(years.get(year) ?? []), post]);
+}
+---
+
+{[...years].map(([year, posts]) => (
+  <section class="year">
+    <h2>{year}</h2>
+    <ul>
+      {posts.map((post) => (
+        <li>
+          <time datetime={post.data.date.toISOString().slice(0, 10)}>
+            {formatDate(post.data.date, { month: 'short', day: 'numeric' })}
+          </time>
+          <div>
+            <a href={postUrl(post)}>{post.data.title}</a>
+            {post.data.draft && <span class="draft">Draft</span>}
+            <p>{post.data.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}

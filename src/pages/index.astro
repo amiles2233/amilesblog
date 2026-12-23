@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import LineupScatter from '../components/LineupScatter.astro';
+import PostList from '../components/PostList.astro';
+import { getPosts, postUrl } from '../lib/posts';
+import { SITE } from '../lib/site';
+
+const posts = await getPosts();
+const source = posts.find((post) => post.id === 'week-11-draftkings-optimal-lineups');
+---
+
+<Base>
+  <section class="hero">
+    <LineupScatter />
+    <div class="hero-text">
+      <h1>{SITE.title}</h1>
+      <p>Data science, applied to sports and finance.</p>
+    </div>
+    <p class="hero-caption">
+      DraftKings players by salary (across) and projected points (up), NFL week 11, 2019. White dots made an
+      optimized lineup. {source && <a href={postUrl(source)}>Read the post</a>}
+    </p>
+  </section>
+  <div class="page"><PostList posts={posts} /></div>
+</Base>

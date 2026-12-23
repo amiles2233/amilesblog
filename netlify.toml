@@ -1,0 +1,27 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# Pages from the old Hugo site that no longer exist on their own.
+[[redirects]]
+  from = "/archives/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/post/"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/page/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-index.xml"
+  status = 301
