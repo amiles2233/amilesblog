@@ -1,0 +1,33 @@
+---
+// The home page picture: every player from the week 11, 2019 post,
+// drawn at build time from the same data as that post's interactive chart.
+import { readFile } from 'node:fs/promises';
+
+const chart = JSON.parse(await readFile('public/charts/week-11-salary-vs-points.json', 'utf8'));
+const [made, missed] = chart.data;
+const xs = [1200, 10900];
+const ys = [-1, 28];
+const pct = (v: number, [lo, hi]: number[]) => `${(((v - lo) / (hi - lo)) * 100).toFixed(2)}%`;
+const dots = (trace: { x: number[]; y: number[]; text: string[] }) =>
+  trace.x.map((x, i) => ({
+    cx: pct(x, xs),
+    cy: pct(ys[1] + ys[0] - trace.y[i], ys),
+    name: trace.text[i].split('<br />').at(-1)!,
+    salary: x,
+    points: trace.y[i],
+  }));
+const inLineups = dots(made);
+const priciest = inLineups.reduce((a, b) => (b.salary > a.salary ? b : a));
+---
+
+<svg class="scatter" role="img" aria-label="Scatter plot of player salary against projected points, rising from lower left to upper right">
+  <g class="missed">{dots(missed).map((d) => <circle cx={d.cx} cy={d.cy} r="3" />)}</g>
+  <g class="made">
+    {inLineups.map((d) => (
+      <circle cx={d.cx} cy={d.cy} r="4.5">
+        <title>{`${d.name}: $${d.salary.toLocaleString('en-US')}, ${d.points.toFixed(1)} points`}</title>
+      </circle>
+    ))}
+  </g>
+  <text x={priciest.cx} y={priciest.cy} dy="-14" text-anchor="end">{priciest.name}</text>
+</svg>

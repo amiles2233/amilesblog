@@ -1,0 +1,13 @@
+---
+import { getPosts, groupByTerm, termUrl, type Taxonomy } from '../lib/posts';
+
+interface Props { kind: Taxonomy }
+const { kind } = Astro.props;
+const groups = groupByTerm(await getPosts(), kind);
+---
+
+<ul class="terms">
+  {groups.map(([term, posts]) => (
+    <li><a href={termUrl(kind, term)}>{term}</a> <span>{posts.length}</span></li>
+  ))}
+</ul>
