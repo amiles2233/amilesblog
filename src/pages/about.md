@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/Page.astro
 title: About
-description: Aaron Miles is a data scientist at Red Ventures who writes about sports, finance and data science.
+description: Aaron Miles is a data scientist at Red Ventures who writes about AI experiments, data science and other rabbit holes.
 ---
 
 Hi, I'm Aaron. I'm a data scientist at Red Ventures, and this is where I write up the questions I get curious about. That's mostly been sports, finance and fantasy football, with some deep learning and probability mixed in.
