@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="592" viewBox="0 0 760 592" font-family="Inter, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Each monitor sees part of the same shot</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a9a89e"/></marker></defs>
+<rect width="760" height="592" fill="#fff"/>
+<text x="24" y="28" font-size="15" font-weight="600" text-anchor="start" fill="#1a1a19">Each monitor sees part of the same shot</text>
+<text x="74" y="68" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">Who and what</text>
+<text x="262" y="68" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">The swing</text>
+<text x="470" y="68" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">The launch</text>
+<text x="668" y="68" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">The result</text>
+<line x1="116" y1="140" x2="204" y2="100" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="140" x2="204" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="140" x2="204" y2="180" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="140" x2="204" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="140" x2="204" y2="260" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="220" x2="204" y2="100" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="220" x2="204" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="220" x2="204" y2="180" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="220" x2="204" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="116" y1="220" x2="204" y2="260" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="100" x2="412" y2="100" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="100" x2="412" y2="180" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="140" x2="412" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="140" x2="412" y2="180" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="180" x2="412" y2="100" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="180" x2="412" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="220" x2="412" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="220" x2="412" y2="260" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="260" x2="412" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="320" y1="260" x2="412" y2="260" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="528" y1="100" x2="618" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="528" y1="140" x2="618" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="528" y1="180" x2="618" y2="140" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="528" y1="220" x2="618" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<line x1="528" y1="260" x2="618" y2="220" stroke="#a9a89e" marker-end="url(#arrow)"/>
+<rect x="32" y="126" width="84" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="74" y="144" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Golfer</text>
+<rect x="32" y="206" width="84" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="74" y="224" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Club</text>
+<rect x="204" y="86" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="262" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Club speed</text>
+<rect x="204" y="126" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="262" y="144" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Attack angle</text>
+<rect x="204" y="166" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="262" y="184" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Strike location</text>
+<rect x="204" y="206" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="262" y="224" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Face angle</text>
+<rect x="204" y="246" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="262" y="264" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Path</text>
+<rect x="412" y="86" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="470" y="104" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Ball speed</text>
+<rect x="412" y="126" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="470" y="144" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Launch angle</text>
+<rect x="412" y="166" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="470" y="184" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Spin rate</text>
+<rect x="412" y="206" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="470" y="224" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Spin axis</text>
+<rect x="412" y="246" width="116" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="470" y="264" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Direction</text>
+<rect x="618" y="126" width="100" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="668" y="144" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Carry</text>
+<rect x="618" y="206" width="100" height="28" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/><text x="668" y="224" font-size="13" font-weight="400" text-anchor="middle" fill="#1a1a19">Offline</text>
+<circle cx="30" cy="304" r="6" fill="#2a7de1"/>
+<text x="44" y="308" font-size="11.5" font-weight="400" text-anchor="start" fill="#5f5e5a">In the table</text>
+<circle cx="138" cy="304" r="6" fill="none" stroke="#a9a89e" stroke-width="1.25"/>
+<text x="152" y="308" font-size="11.5" font-weight="400" text-anchor="start" fill="#5f5e5a">Hidden</text>
+<rect x="24" y="324" width="224" height="152" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/>
+<line x1="52" y1="404" x2="108" y2="386" stroke="#deddd6"/>
+<line x1="52" y1="404" x2="108" y2="404" stroke="#deddd6"/>
+<line x1="52" y1="404" x2="108" y2="422" stroke="#deddd6"/>
+<line x1="52" y1="404" x2="108" y2="440" stroke="#deddd6"/>
+<line x1="52" y1="404" x2="108" y2="458" stroke="#deddd6"/>
+<line x1="52" y1="440" x2="108" y2="386" stroke="#deddd6"/>
+<line x1="52" y1="440" x2="108" y2="404" stroke="#deddd6"/>
+<line x1="52" y1="440" x2="108" y2="422" stroke="#deddd6"/>
+<line x1="52" y1="440" x2="108" y2="440" stroke="#deddd6"/>
+<line x1="52" y1="440" x2="108" y2="458" stroke="#deddd6"/>
+<line x1="108" y1="386" x2="164" y2="386" stroke="#deddd6"/>
+<line x1="108" y1="386" x2="164" y2="422" stroke="#deddd6"/>
+<line x1="108" y1="404" x2="164" y2="404" stroke="#deddd6"/>
+<line x1="108" y1="404" x2="164" y2="422" stroke="#deddd6"/>
+<line x1="108" y1="422" x2="164" y2="386" stroke="#deddd6"/>
+<line x1="108" y1="422" x2="164" y2="440" stroke="#deddd6"/>
+<line x1="108" y1="440" x2="164" y2="440" stroke="#deddd6"/>
+<line x1="108" y1="440" x2="164" y2="458" stroke="#deddd6"/>
+<line x1="108" y1="458" x2="164" y2="440" stroke="#deddd6"/>
+<line x1="108" y1="458" x2="164" y2="458" stroke="#deddd6"/>
+<line x1="164" y1="386" x2="220" y2="404" stroke="#deddd6"/>
+<line x1="164" y1="404" x2="220" y2="404" stroke="#deddd6"/>
+<line x1="164" y1="422" x2="220" y2="404" stroke="#deddd6"/>
+<line x1="164" y1="440" x2="220" y2="440" stroke="#deddd6"/>
+<line x1="164" y1="458" x2="220" y2="440" stroke="#deddd6"/>
+<circle cx="52" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="52" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="108" cy="386" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="108" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="108" cy="422" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="108" cy="440" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="108" cy="458" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="164" cy="386" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="164" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="164" cy="422" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="164" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="164" cy="458" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="220" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="220" cy="440" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<text x="136" y="347" font-size="13" font-weight="600" text-anchor="middle" fill="#1a1a19">Ball only</text>
+<text x="136" y="365" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">Measures the launch</text>
+<rect x="268" y="324" width="224" height="152" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/>
+<line x1="296" y1="404" x2="352" y2="386" stroke="#deddd6"/>
+<line x1="296" y1="404" x2="352" y2="404" stroke="#deddd6"/>
+<line x1="296" y1="404" x2="352" y2="422" stroke="#deddd6"/>
+<line x1="296" y1="404" x2="352" y2="440" stroke="#deddd6"/>
+<line x1="296" y1="404" x2="352" y2="458" stroke="#deddd6"/>
+<line x1="296" y1="440" x2="352" y2="386" stroke="#deddd6"/>
+<line x1="296" y1="440" x2="352" y2="404" stroke="#deddd6"/>
+<line x1="296" y1="440" x2="352" y2="422" stroke="#deddd6"/>
+<line x1="296" y1="440" x2="352" y2="440" stroke="#deddd6"/>
+<line x1="296" y1="440" x2="352" y2="458" stroke="#deddd6"/>
+<line x1="352" y1="386" x2="408" y2="386" stroke="#deddd6"/>
+<line x1="352" y1="386" x2="408" y2="422" stroke="#deddd6"/>
+<line x1="352" y1="404" x2="408" y2="404" stroke="#deddd6"/>
+<line x1="352" y1="404" x2="408" y2="422" stroke="#deddd6"/>
+<line x1="352" y1="422" x2="408" y2="386" stroke="#deddd6"/>
+<line x1="352" y1="422" x2="408" y2="440" stroke="#deddd6"/>
+<line x1="352" y1="440" x2="408" y2="440" stroke="#deddd6"/>
+<line x1="352" y1="440" x2="408" y2="458" stroke="#deddd6"/>
+<line x1="352" y1="458" x2="408" y2="440" stroke="#deddd6"/>
+<line x1="352" y1="458" x2="408" y2="458" stroke="#deddd6"/>
+<line x1="408" y1="386" x2="464" y2="404" stroke="#deddd6"/>
+<line x1="408" y1="404" x2="464" y2="404" stroke="#deddd6"/>
+<line x1="408" y1="422" x2="464" y2="404" stroke="#deddd6"/>
+<line x1="408" y1="440" x2="464" y2="440" stroke="#deddd6"/>
+<line x1="408" y1="458" x2="464" y2="440" stroke="#deddd6"/>
+<circle cx="296" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="296" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="352" cy="386" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="352" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="352" cy="422" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="352" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="352" cy="458" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="408" cy="386" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="408" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="408" cy="422" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="408" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="408" cy="458" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="464" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="464" cy="440" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<text x="380" y="347" font-size="13" font-weight="600" text-anchor="middle" fill="#1a1a19">Camera, ball and club</text>
+<text x="380" y="365" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">Adds the swing and strike</text>
+<rect x="512" y="324" width="224" height="152" rx="8" fill="none" stroke="#a9a89e" stroke-width="1.25"/>
+<line x1="540" y1="404" x2="596" y2="386" stroke="#deddd6"/>
+<line x1="540" y1="404" x2="596" y2="404" stroke="#deddd6"/>
+<line x1="540" y1="404" x2="596" y2="422" stroke="#deddd6"/>
+<line x1="540" y1="404" x2="596" y2="440" stroke="#deddd6"/>
+<line x1="540" y1="404" x2="596" y2="458" stroke="#deddd6"/>
+<line x1="540" y1="440" x2="596" y2="386" stroke="#deddd6"/>
+<line x1="540" y1="440" x2="596" y2="404" stroke="#deddd6"/>
+<line x1="540" y1="440" x2="596" y2="422" stroke="#deddd6"/>
+<line x1="540" y1="440" x2="596" y2="440" stroke="#deddd6"/>
+<line x1="540" y1="440" x2="596" y2="458" stroke="#deddd6"/>
+<line x1="596" y1="386" x2="652" y2="386" stroke="#deddd6"/>
+<line x1="596" y1="386" x2="652" y2="422" stroke="#deddd6"/>
+<line x1="596" y1="404" x2="652" y2="404" stroke="#deddd6"/>
+<line x1="596" y1="404" x2="652" y2="422" stroke="#deddd6"/>
+<line x1="596" y1="422" x2="652" y2="386" stroke="#deddd6"/>
+<line x1="596" y1="422" x2="652" y2="440" stroke="#deddd6"/>
+<line x1="596" y1="440" x2="652" y2="440" stroke="#deddd6"/>
+<line x1="596" y1="440" x2="652" y2="458" stroke="#deddd6"/>
+<line x1="596" y1="458" x2="652" y2="440" stroke="#deddd6"/>
+<line x1="596" y1="458" x2="652" y2="458" stroke="#deddd6"/>
+<line x1="652" y1="386" x2="708" y2="404" stroke="#deddd6"/>
+<line x1="652" y1="404" x2="708" y2="404" stroke="#deddd6"/>
+<line x1="652" y1="422" x2="708" y2="404" stroke="#deddd6"/>
+<line x1="652" y1="440" x2="708" y2="440" stroke="#deddd6"/>
+<line x1="652" y1="458" x2="708" y2="440" stroke="#deddd6"/>
+<circle cx="540" cy="404" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="540" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="596" cy="386" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="596" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="596" cy="422" r="6" fill="#fff" stroke="#a9a89e" stroke-width="1.25"/>
+<circle cx="596" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="596" cy="458" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="652" cy="386" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="652" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="652" cy="422" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="652" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="652" cy="458" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="708" cy="404" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<circle cx="708" cy="440" r="6" fill="#2a7de1" stroke="#2a7de1" stroke-width="1.25"/>
+<text x="624" y="347" font-size="13" font-weight="600" text-anchor="middle" fill="#1a1a19">Radar, outdoors</text>
+<text x="624" y="365" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">Adds the flight, misses strike</text>
+<line x1="136" y1="476" x2="136" y2="510" stroke="#a9a89e" stroke-width="1.25" marker-end="url(#arrow)"/>
+<line x1="380" y1="476" x2="380" y2="510" stroke="#a9a89e" stroke-width="1.25" marker-end="url(#arrow)"/>
+<line x1="624" y1="476" x2="624" y2="510" stroke="#a9a89e" stroke-width="1.25" marker-end="url(#arrow)"/>
+<rect x="24" y="512" width="712" height="60" rx="8" fill="#2a7de1" fill-opacity="0.12" stroke="#2a7de1" stroke-width="2"/>
+<text x="380" y="538" font-size="13" font-weight="600" text-anchor="middle" fill="#1a1a19">One PFN reads whichever columns it gets</text>
+<text x="380" y="557" font-size="11.5" font-weight="400" text-anchor="middle" fill="#5f5e5a">What it can’t see shows up as uncertainty in the prediction</text>
+</svg>
