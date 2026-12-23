@@ -1,7 +1,8 @@
 export const SITE = {
   title: "Aaron's Analytics Blog",
   author: 'Aaron Miles',
-  description: 'Aaron Miles on data science, sports and finance.',
+  tagline: 'AI experiments, data science and other rabbit holes.',
+  description: 'Aaron Miles on AI experiments, data science and other rabbit holes.',
 };
 
 export const LINKS = [
