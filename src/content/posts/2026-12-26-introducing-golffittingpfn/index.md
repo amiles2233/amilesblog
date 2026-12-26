@@ -30,7 +30,7 @@ Hitting 100 shots with each club only gets you to the right one about half the t
 
 A good fitter gets around this with experience. They’ve watched a lot of golfers, so they can look at your swings and have a feel for how you’d react to something different. I want a model that does the same thing with the 10 to 25 swings you’d hit anyway.
 
-Fitters will often show you a dispersion plot, which is a good start. I want to add two things to it. The first is what the difference is worth in strokes gained, so you can weigh a couple of yards against a tighter group. The second is how sure you can be from a handful of shots. It won’t tell you a club is definitely better. It’ll give you the chance that it helps, and sometimes that’s a coin flip.
+Fitters will often show you a dispersion plot, which is a good start. I want to add two things to it. The first is what the difference is worth in strokes gained, so you can weigh a couple of yards against a tighter group. The second is how sure you can be from a handful of shots. It won’t tell you a club is definitely better. It’ll give you the chance that it helps, even if it's a coin flip.
 
 ## What it does
 
@@ -54,7 +54,7 @@ Before they hit it, the model gave the new driver a 42% chance of helping, based
 
 Most of that curve sits within 2 strokes per 100 drives of zero, either way. I simulated 4,096 shots with each driver to see who was right. The new one is really about 1 yard longer and costs them 0.3 strokes per 100 drives, so it’s basically the same club for them.
 
-The curve comes from two steps. The model predicts the average strokes gained with each club, which for drivers counts both distance and finding the fairway. Then a second step, tuned on other made-up golfers, works out how much to trust the difference. I’m not setting a cutoff for when to switch. You get the curve and the percentage, and the call is yours.
+The curve comes from two steps. The model predicts the average strokes gained with each club, which for drivers counts both distance and finding the fairway. Then a second step, tuned on other made-up golfers, works out how much to trust the difference. I’m not setting a cutoff for when to switch, you make that decision yourself.
 
 ### About the same yards, two different answers
 
@@ -156,4 +156,4 @@ The biggest hole in all of this is real golfers hitting more than one club. I ne
 
 What I’m after is every shot, from the same golfer, with two or more clubs of the same type, plus the specs of each club. That’s the only way to check the part I trust least, which is how people react to a different club.
 
-There’s some public data too. [CaddieSet](https://github.com/damilab/CaddieSet) has 1,757 shots from eight golfers. It doesn’t list club specs, so it can’t tell me much about switching clubs, but it could help me check how much real shots scatter.
+There’s some public data too. [CaddieSet](https://github.com/damilab/CaddieSet) has 1,757 shots from eight golfers. It doesn’t list club specs, so it can’t tell me much about switching clubs, but it could help check the math on how much real shots scatter.
