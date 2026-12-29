@@ -25,3 +25,84 @@
   from = "/sitemap.xml"
   to = "/sitemap-index.xml"
   status = 301
+
+# The old Hugo tags page linked to /rstats instead of /tags/rstats/.
+[[redirects]]
+  from = "/data-science"
+  to = "/tags/data-science/"
+  status = 301
+
+[[redirects]]
+  from = "/deep-learning"
+  to = "/tags/deep-learning/"
+  status = 301
+
+[[redirects]]
+  from = "/dfs"
+  to = "/tags/dfs/"
+  status = 301
+
+[[redirects]]
+  from = "/facebook"
+  to = "/tags/facebook/"
+  status = 301
+
+[[redirects]]
+  from = "/finance"
+  to = "/tags/finance/"
+  status = 301
+
+[[redirects]]
+  from = "/forecasting"
+  to = "/tags/forecasting/"
+  status = 301
+
+[[redirects]]
+  from = "/movies"
+  to = "/tags/movies/"
+  status = 301
+
+[[redirects]]
+  from = "/nba"
+  to = "/tags/nba/"
+  status = 301
+
+[[redirects]]
+  from = "/network"
+  to = "/tags/network/"
+  status = 301
+
+[[redirects]]
+  from = "/nfl"
+  to = "/tags/nfl/"
+  status = 301
+
+[[redirects]]
+  from = "/probability"
+  to = "/tags/probability/"
+  status = 301
+
+[[redirects]]
+  from = "/rstats"
+  to = "/tags/rstats/"
+  status = 301
+
+[[redirects]]
+  from = "/tensorflow"
+  to = "/tags/tensorflow/"
+  status = 301
+
+[[redirects]]
+  from = "/tfidf"
+  to = "/tags/tfidf/"
+  status = 301
+
+[[redirects]]
+  from = "/tidytext"
+  to = "/tags/tidytext/"
+  status = 301
+
+[[redirects]]
+  from = "/viz"
+  to = "/tags/viz/"
+  status = 301
